@@ -14,7 +14,7 @@ my_list.pop()
 my_list.sort()
 
 index_30 = my_list.index("30")
-print("Index of 30:",index_30)
+print("Index of 30:", index_30)
 print("my_list:", my_list)
 
 
